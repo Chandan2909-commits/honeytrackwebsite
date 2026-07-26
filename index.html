@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HoneyTrack — Build Habits That Actually Stick</title>
+  <meta name="description" content="HoneyTrack is an AI-native habit and wellness tracker. Streaks, mood diary, AI letters, and deep analytics — all in one warm, beautiful app." />
+  <link rel="icon" type="image/png" sizes="512x512" href="icon-512.png" />
+  <link rel="apple-touch-icon" href="icon-512.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+</head>
+<body>
+
+  <!-- SITE HEADER / NAVBAR -->
+  <header class="site-header">
+    <div class="header-container">
+      <a href="#" class="brand-logo">
+        <img src="icon-512.png" alt="HoneyTrack" class="brand-icon" />
+        <div class="brand-text">
+          <span class="brand-title">HoneyTrack</span>
+          <span class="brand-subtitle">by Conscious Living</span>
+        </div>
+      </a>
+      <nav class="desktop-menu">
+        <a href="#features">Features</a>
+        <a href="#screens">How it looks</a>
+        <a href="#how-it-works">How it works</a>
+        <a href="#privacy">Privacy</a>
+      </nav>
+      <div class="header-action">
+        <a href="#download" class="btn btn-dark">Get HoneyTrack</a>
+      </div>
+      <button class="mobile-toggle" id="hamburger" aria-label="Toggle menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="navMobile">
+      <a href="#features">Features</a>
+      <a href="#screens">How it looks</a>
+      <a href="#how-it-works">How it works</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#download" class="btn btn-dark">Get HoneyTrack</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-blobs">
+      <div class="hblob hb1"></div>
+      <div class="hblob hb2"></div>
+      <div class="hblob hb3"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge"><span class="badge-dot"></span>Conscious Living · HoneyTrack</div>
+      <h1 class="hero-title">Build habits<br />that actually<br /><em>stick.</em></h1>
+      <p class="hero-sub">An AI-native habit and wellness tracker that helps you stay consistent, understand yourself deeply, and grow — one golden day at a time.</p>
+      <div class="hero-cta">
+        <a href="#download" class="btn btn-dark btn-lg">Get HoneyTrack</a>
+        <a href="#screens" class="btn btn-ghost btn-lg">See the app →</a>
+      </div>
+      <div class="hero-proof">
+        <div class="proof-dots">
+          <div class="pdot" style="background:#d4a017"></div>
+          <div class="pdot" style="background:#e8c44a"></div>
+          <div class="pdot" style="background:#f2d97a"></div>
+          <div class="pdot" style="background:#f7e9a0"></div>
+        </div>
+        <p>Built for professionals, creators &amp; wellness seekers</p>
+      </div>
+    </div>
+    <div class="hero-phones">
+      <div class="phone-glow pg-left"></div>
+      <div class="phone-glow pg-right"></div>
+      <div class="phone-frame pf-far">
+        <img src="home.png" alt="HoneyTrack diary calendar view" />
+      </div>
+      <div class="phone-frame pf-back">
+        <img src="calendar.png" alt="HoneyTrack dashboard with tasks" />
+      </div>
+      <div class="phone-frame pf-front">
+        <img src="home.png" alt="HoneyTrack main dashboard" />
+      </div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <span>Streak Tracking</span><span class="msep">·</span>
+      <span>AI Letters</span><span class="msep">·</span>
+      <span>Mood Diary</span><span class="msep">·</span>
+      <span>Hero Tasks</span><span class="msep">·</span>
+      <span>Habit Analytics</span><span class="msep">·</span>
+      <span>Carry-Forward AI</span><span class="msep">·</span>
+      <span>Streak Freezes</span><span class="msep">·</span>
+      <span>Theme Engine</span><span class="msep">·</span>
+      <span>Dark Mode</span><span class="msep">·</span>
+      <span>Streak Tracking</span><span class="msep">·</span>
+      <span>AI Letters</span><span class="msep">·</span>
+      <span>Mood Diary</span><span class="msep">·</span>
+      <span>Hero Tasks</span><span class="msep">·</span>
+      <span>Habit Analytics</span><span class="msep">·</span>
+      <span>Carry-Forward AI</span><span class="msep">·</span>
+      <span>Streak Freezes</span><span class="msep">·</span>
+      <span>Theme Engine</span><span class="msep">·</span>
+      <span>Dark Mode</span><span class="msep">·</span>
+    </div>
+  </div>
+
+  <!-- PILLARS -->
+  <section class="pillars-section" id="about">
+    <div class="container">
+      <div class="section-label">Our Philosophy</div>
+      <h2 class="section-title">Three pillars.<br />One golden streak.</h2>
+      <div class="pillars-grid">
+        <div class="pillar-card">
+          <div class="pillar-icon">
+            <lottie-player src="lottie/fire.json" background="transparent" speed="0.8" style="width:160px;height:160px;" autoplay loop></lottie-player>
+          </div>
+          <h3>Streak Intelligence</h3>
+          <p>Track every unbroken day. Smart Streak Freezes let you take protected rest days without losing the momentum you've earned.</p>
+        </div>
+        <div class="pillar-card pillar-dark">
+          <div class="pillar-icon">
+            <lottie-player src="lottie/ai.json" background="transparent" speed="0.8" style="width:160px;height:160px;" autoplay loop></lottie-player>
+          </div>
+          <h3>AI-Native by Design</h3>
+          <p>The AI agent works silently — carrying forward unfinished tasks, writing reflective letters from your diary, and surfacing your hardest and most consistent habits.</p>
+        </div>
+        <div class="pillar-card">
+          <div class="pillar-icon">
+            <lottie-player src="lottie/palette.json" background="transparent" speed="0.8" style="width:160px;height:160px;" autoplay loop></lottie-player>
+          </div>
+          <h3>Warm Minimalism</h3>
+          <p>Four curated themes — Sky Blue, Amber Gold, Blush Warm, and Mono — each with full dark mode. Your tracker, your aesthetic.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCREENS — alternating layout -->
+  <section class="screens-section" id="screens">
+    <div class="container">
+      <div class="section-label">The App</div>
+      <h2 class="section-title">Every screen,<br />thoughtfully designed.</h2>
+      <p class="section-sub">A peek inside HoneyTrack — from your daily command center to your deepest habit insights.</p>
+
+      <div class="screen-row">
+        <div class="screen-row-phone"><div class="screen-row-frame"><img src="home.png" alt="HoneyTrack dashboard" /></div></div>
+        <div class="screen-row-text">
+          <div class="screen-row-tag">01 · Dashboard</div>
+          <h3>Your daily command center.</h3>
+          <p>Wake up to a context-aware greeting and a crystal-clear picture of your day. Hero Tasks — your absolute must-dos — sit front and center, alongside your daily routines. A real-time progress bar shows exactly how far you've come.</p>
+          <ul class="screen-row-bullets">
+            <li>Dynamic time-aware greetings</li>
+            <li>Hero Tasks vs Routine separation</li>
+            <li>Real-time completion progress bar</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="screen-row screen-row-flip">
+        <div class="screen-row-text">
+          <div class="screen-row-tag">02 · Tasks</div>
+          <h3>Hero tasks. Routine habits. Done.</h3>
+          <p>Log inline notes directly against any task without leaving the dashboard. The AI carry-forward banner surfaces unfinished Hero Tasks from yesterday, letting you seamlessly pick up where you left off.</p>
+          <ul class="screen-row-bullets">
+            <li>Inline task notes without context-switching</li>
+            <li>AI carry-forward for yesterday's Hero Tasks</li>
+            <li>Streak Freeze protection for rest days</li>
+          </ul>
+        </div>
+        <div class="screen-row-phone"><div class="screen-row-frame"><img src="activity.png" alt="HoneyTrack tasks" /></div></div>
+      </div>
+
+      <div class="screen-row">
+        <div class="screen-row-phone"><div class="screen-row-frame"><img src="calendar.png" alt="HoneyTrack mood calendar" /></div></div>
+        <div class="screen-row-text">
+          <div class="screen-row-tag">03 · Diary</div>
+          <h3>Your mood, visualized.</h3>
+          <p>The Diary calendar view gives you a month-at-a-glance emotional map — each day colored by your recorded mood (Happy, Peaceful, Fantastic, Tired). Switch to Timeline view for a chronological story of your reflections.</p>
+          <ul class="screen-row-bullets">
+            <li>Mood-colored calendar grid</li>
+            <li>Timeline + Calendar dual views</li>
+            <li>Quick-action mood recording</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="screen-row screen-row-flip">
+        <div class="screen-row-text">
+          <div class="screen-row-tag">04 · AI Letters</div>
+          <h3>Write your day. Let AI reflect it back.</h3>
+          <p>Powered by Groq integration, HoneyTrack reads your diary entries and synthesizes them into empathetic, beautifully written AI Letters — reflective summaries that help you see patterns you might have missed.</p>
+          <ul class="screen-row-bullets">
+            <li>Real-time AI letter generation via Groq</li>
+            <li>Emotionally aware reflective writing</li>
+            <li>Private diary editor with mood tagging</li>
+          </ul>
+        </div>
+        <div class="screen-row-phone"><div class="screen-row-frame"><img src="Screenshot 2026-07-26 232245.png" alt="HoneyTrack diary AI letters" /></div></div>
+      </div>
+
+      <div class="screen-row">
+        <div class="screen-row-phone"><div class="screen-row-frame"><img src="heatmap.png" alt="HoneyTrack analytics" /></div></div>
+        <div class="screen-row-text">
+          <div class="screen-row-tag">05 · Analytics</div>
+          <h3>Deep insights without the overwhelm.</h3>
+          <p>The Analytics tab gives you a YTD contribution grid — a 365-day GitHub-style heatmap of your activity — alongside a streak widget with your current unbroken run, completion badge, and remaining Streak Freezes.</p>
+          <ul class="screen-row-bullets">
+            <li>365-day YTD contribution heatmap</li>
+            <li>Streak counter with flame badge</li>
+            <li>Weekly checkmark pill summary</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="screen-row screen-row-flip">
+        <div class="screen-row-text">
+          <div class="screen-row-tag">06 · Habit Insights</div>
+          <h3>See your patterns. Change your behavior.</h3>
+          <p>An interactive SVG bar chart tracks your task completion over time with hover tooltips. AI habit insights surface your most consistent habit and your hardest one — so you know exactly where to focus next.</p>
+          <ul class="screen-row-bullets">
+            <li>Interactive bar chart with tooltips</li>
+            <li>AI-identified Consistent Habit</li>
+            <li>AI-flagged Hardest Habit to tackle</li>
+          </ul>
+        </div>
+        <div class="screen-row-phone"><div class="screen-row-frame"><img src="Screenshot 2026-07-26 232320.png" alt="HoneyTrack habit insights" /></div></div>
+      </div>
+
+      <div class="screen-row">
+        <div class="screen-row-phone"><div class="screen-row-frame"><img src="Screenshot 2026-07-26 232349.png" alt="HoneyTrack themes" /></div></div>
+        <div class="screen-row-text">
+          <div class="screen-row-tag">07 · Themes</div>
+          <h3>Your app. Your aesthetic.</h3>
+          <p>Choose from Sky Blue, Amber Gold, Blush Warm, or Mono. Every theme supports both Light and Dark mode, updating native status bars to match. Your tracker should feel like yours — not everyone else's.</p>
+          <ul class="screen-row-bullets">
+            <li>4 curated palettes: Sky Blue, Amber Gold, Blush Warm, Mono</li>
+            <li>Full dark mode for every theme</li>
+            <li>Native status bar color matching</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FEATURES BENTO -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="section-label">Features</div>
+      <h2 class="section-title">Everything you need<br />to build the life you want.</h2>
+      <div class="features-grid">
+
+        <div class="feat-card feat-large">
+          <div class="feat-visual streak-visual">
+            <div class="streak-badge">
+              <lottie-player src="lottie/fire.json" background="transparent" speed="1" style="width:80px;height:80px;margin:0 auto;" autoplay loop></lottie-player>
+              <div class="streak-num">47</div>
+              <div class="streak-label">day streak</div>
+            </div>
+            <div class="freeze-row">
+              <div class="freeze-pip filled"></div><div class="freeze-pip filled"></div>
+              <div class="freeze-pip filled"></div><div class="freeze-pip filled"></div>
+              <div class="freeze-pip"></div><div class="freeze-pip"></div>
+            </div>
+            <div class="freeze-label">4 of 6 Streak Freezes used</div>
+          </div>
+          <div class="feat-text">
+            <div class="feat-tag">Consistency</div>
+            <h3>Streak Freezes</h3>
+            <p>Life happens. HoneyTrack gives you 6 protected rest days per month — take a day off without breaking your streak. Rest is part of the plan.</p>
+          </div>
+        </div>
+
+        <div class="feat-card">
+          <div class="feat-visual carry-visual">
+            <div class="carry-card">
+              <div class="carry-icon">
+                <lottie-player src="lottie/ai.json" background="transparent" speed="1" style="width:44px;height:44px;" autoplay loop></lottie-player>
+              </div>
+              <div class="carry-text">
+                <div class="carry-title">2 Hero Tasks from yesterday</div>
+                <div class="carry-sub">Carry them forward to today?</div>
+              </div>
+              <div class="carry-btn">Yes →</div>
+            </div>
+          </div>
+          <div class="feat-text">
+            <div class="feat-tag">AI-Powered</div>
+            <h3>Carry-Forward AI</h3>
+            <p>Unfinished Hero Tasks from yesterday surface automatically each morning. One tap moves them forward — nothing falls through the cracks.</p>
+          </div>
+        </div>
+
+        <div class="feat-card">
+          <div class="feat-visual heatmap-visual">
+            <div class="mini-heatmap">
+              <div class="hm-row" id="hmRow1"></div>
+              <div class="hm-row" id="hmRow2"></div>
+              <div class="hm-row" id="hmRow3"></div>
+              <div class="hm-row" id="hmRow4"></div>
+              <div class="hm-row" id="hmRow5"></div>
+              <div class="hm-row" id="hmRow6"></div>
+              <div class="hm-row" id="hmRow7"></div>
+            </div>
+            <div class="hm-label">365-day YTD contribution grid</div>
+          </div>
+          <div class="feat-text">
+            <div class="feat-tag">Analytics</div>
+            <h3>YTD Contribution Grid</h3>
+            <p>A GitHub-style 365-day heatmap shows your full year at a glance — color-coded from empty to perfect, celebrating every active day.</p>
+          </div>
+        </div>
+
+        <div class="feat-card feat-accent">
+          <div class="feat-visual letter-visual">
+            <div class="letter-lines">
+              <div class="ll"></div><div class="ll short"></div>
+              <div class="ll"></div><div class="ll short"></div><div class="ll"></div>
+            </div>
+            <div class="letter-badge">✦ AI Letter</div>
+          </div>
+          <div class="feat-text">
+            <div class="feat-tag">Groq AI</div>
+            <h3>AI Letters</h3>
+            <p>Groq reads your diary and writes empathetic, synthesized reflections. Like a thoughtful friend who's read everything you've written.</p>
+          </div>
+        </div>
+
+        <div class="feat-card">
+          <div class="feat-visual mood-cal-visual">
+            <div class="mood-mini-grid">
+              <div class="mm-day" style="background:#fbbf24"></div>
+              <div class="mm-day" style="background:#34d399"></div>
+              <div class="mm-day" style="background:#60a5fa"></div>
+              <div class="mm-day empty"></div>
+              <div class="mm-day" style="background:#fbbf24"></div>
+              <div class="mm-day" style="background:#f87171"></div>
+              <div class="mm-day" style="background:#34d399"></div>
+              <div class="mm-day" style="background:#a78bfa"></div>
+              <div class="mm-day" style="background:#fbbf24"></div>
+              <div class="mm-day" style="background:#34d399"></div>
+              <div class="mm-day empty"></div>
+              <div class="mm-day" style="background:#60a5fa"></div>
+            </div>
+          </div>
+          <div class="feat-text">
+            <div class="feat-tag">Diary</div>
+            <h3>Mood Calendar</h3>
+            <p>Every day gets a color matching your mood. Scroll back any month and see your emotional landscape — it tells you more than you expect.</p>
+          </div>
+        </div>
+
+        <div class="feat-card feat-large">
+          <div class="feat-visual themes-visual">
+            <div class="theme-swatches">
+              <div class="tswatch sky"><span>Sky Blue</span></div>
+              <div class="tswatch amber active"><span>Amber Gold</span></div>
+              <div class="tswatch blush"><span>Blush Warm</span></div>
+              <div class="tswatch mono"><span>Mono</span></div>
+            </div>
+          </div>
+          <div class="feat-text">
+            <div class="feat-tag">Personalization</div>
+            <h3>4 Themes + Dark Mode</h3>
+            <p>Sky Blue, Amber Gold, Blush Warm, Mono — each theme ships with a full dark mode. Switch anytime. The app adapts the status bar color to match.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="how-it-works" id="how-it-works">
+    <div class="container">
+      <div class="section-label">How it works</div>
+      <h2 class="section-title">From intention<br />to unbroken streak.</h2>
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">01</div>
+          <div class="step-body">
+            <h3>Plan Your Day</h3>
+            <p>Add Hero Tasks — your absolute must-dos — and Routine Tasks. Set your daily intention in under a minute.</p>
+          </div>
+        </div>
+        <div class="step-divider"></div>
+        <div class="step">
+          <div class="step-num">02</div>
+          <div class="step-body">
+            <h3>Track &amp; Log</h3>
+            <p>Check off tasks as you go. Log inline notes. Record your mood in the Diary. Take a Streak Freeze when life demands it.</p>
+          </div>
+        </div>
+        <div class="step-divider"></div>
+        <div class="step">
+          <div class="step-num">03</div>
+          <div class="step-body">
+            <h3>Let AI Work</h3>
+            <p>The agent carries forward unfinished work, writes reflective AI letters from your diary, and surfaces your habit patterns automatically.</p>
+          </div>
+        </div>
+        <div class="step-divider"></div>
+        <div class="step">
+          <div class="step-num">04</div>
+          <div class="step-body">
+            <h3>Grow Consistently</h3>
+            <p>Watch your streak grow. Review your YTD heatmap. Use analytics to double down on what's working and fix what isn't.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRIVACY -->
+  <section class="privacy-section" id="privacy">
+    <div class="container">
+      <div class="privacy-inner">
+        <div class="privacy-text">
+          <div class="section-label">Privacy First</div>
+          <h2 class="section-title">Your habits are<br />your own.</h2>
+          <p>HoneyTrack stores everything locally by default. Your streaks, diary entries, and mood data never leave your device unless you choose to sync. No selling, no sharing, no surveillance.</p>
+          <ul class="privacy-list">
+            <li>✓ Local-first — zero cloud required to start</li>
+            <li>✓ AI Letters — your text is processed, never stored by Groq</li>
+            <li>✓ Full data export anytime</li>
+            <li>✓ No ads, no trackers, no third-party analytics</li>
+            <li>✓ Delete everything with one tap</li>
+          </ul>
+        </div>
+        <div class="privacy-visual">
+          <div class="lock-card">
+            <div class="lock-icon">
+              <lottie-player src="lottie/lock.json" background="transparent" speed="0.7" style="width:160px;height:160px;" autoplay loop></lottie-player>
+            </div>
+            <h4>Your data never leaves without you</h4>
+            <div class="lock-stats">
+              <div class="lock-stat"><span class="ls-num">0</span><span>trackers</span></div>
+              <div class="lock-stat"><span class="ls-num">100%</span><span>opt-in sync</span></div>
+              <div class="lock-stat"><span class="ls-num">∞</span><span>export freedom</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DOWNLOAD CTA -->
+  <section class="download-section" id="download">
+    <div class="container">
+      <div class="download-inner">
+        <div class="download-blobs">
+          <div class="hblob hb1"></div><div class="hblob hb2"></div>
+        </div>
+        <div class="download-content">
+          <div class="section-label">Get Started</div>
+          <h2 class="download-title">Start your streak<br />today.</h2>
+          <p>Free to download. No subscription to start. Your best streak is still ahead.</p>
+          <div class="download-btns">
+            <a href="#" class="btn btn-dark btn-lg">Download for Android</a>
+            <a href="#features" class="btn btn-outline btn-lg">See all features</a>
+          </div>
+          <p class="download-note">By Conscious Living · HoneyTrack v1.0.0</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <img src="icon-512.png" alt="HoneyTrack" width="48" height="48" style="border-radius:13px;display:block;flex-shrink:0;" />
+            <div class="nav-logo-text">
+              <span class="footer-logo-name">HoneyTrack</span>
+              <span class="footer-logo-by">by Conscious Living</span>
+            </div>
+          </div>
+          <p>An AI-native habit and wellness tracker.<br />Build consistency. Understand yourself. Grow.</p>
+        </div>
+        <div class="footer-links">
+          <div class="footer-col">
+            <h5>Product</h5>
+            <a href="#features">Features</a>
+            <a href="#screens">App Screens</a>
+            <a href="#how-it-works">How it works</a>
+            <a href="#download">Download</a>
+          </div>
+          <div class="footer-col">
+            <h5>Company</h5>
+            <a href="#">Conscious Living</a>
+            <a href="#">About Us</a>
+            <a href="https://mindspace.consciousliving.app">Mind Space</a>
+          </div>
+          <div class="footer-col">
+            <h5>Legal</h5>
+            <a href="privacy-policy.html">Privacy Policy</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Conscious Living. All rights reserved.</span>
+        <span>HoneyTrack · v1.0.0 · Made with love by the CrossTech team</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
